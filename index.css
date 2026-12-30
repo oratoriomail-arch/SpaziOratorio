@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 216 33% 97%;
+    --foreground: 224 47% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 224 47% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 47% 13%;
+    --primary: 226 71% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 30% 93%;
+    --secondary-foreground: 224 47% 13%;
+    --muted: 220 30% 94%;
+    --muted-foreground: 220 12% 40%;
+    --accent: 43 96% 56%;
+    --accent-foreground: 224 47% 13%;
+    --destructive: 0 62% 47%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 219 24% 87%;
+    --input: 219 24% 80%;
+    --ring: 226 71% 45%;
+
+    --clay: 226 71% 40%;
+    --clay-soft: 224 80% 94%;
+    --sage: 162 72% 27%;
+    --sage-soft: 158 55% 91%;
+    --sand: 220 35% 94%;
+    --ink: 224 47% 11%;
+
+    --chart-1: 18 52% 52%;
+    --chart-2: 145 18% 38%;
+    --chart-3: 40 40% 62%;
+    --chart-4: 200 30% 45%;
+    --chart-5: 340 40% 58%;
+
+    --radius: 0.625rem;
+
+    --font-heading: "Bricolage Grotesque", system-ui, sans-serif;
+    --font-body: "Figtree", system-ui, sans-serif;
+    --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  .dark {
+    --background: 224 40% 8%;
+    --foreground: 216 33% 95%;
+    --card: 224 34% 12%;
+    --card-foreground: 216 33% 95%;
+    --popover: 224 34% 12%;
+    --popover-foreground: 216 33% 95%;
+    --primary: 222 90% 72%;
+    --primary-foreground: 224 47% 11%;
+    --secondary: 224 24% 19%;
+    --secondary-foreground: 40 25% 95%;
+    --muted: 224 24% 19%;
+    --muted-foreground: 218 16% 68%;
+    --accent: 43 96% 56%;
+    --accent-foreground: 224 47% 11%;
+    --destructive: 0 55% 42%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 224 22% 24%;
+    --input: 224 22% 30%;
+    --ring: 222 90% 72%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+    font-optical-sizing: auto;
+    letter-spacing: -0.015em;
+  }
+}
+
+@layer utilities {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply text-sm font-medium text-muted-foreground;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
